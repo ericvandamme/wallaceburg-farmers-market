@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wallaceburgbia.com//Wallaceburg Farmers Market//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wallaceburg-farmers-market@wallaceburgbia.com
+DTSTAMP:20260310T120000Z
+DTSTART;TZID=America/Toronto:20260606T080000
+DTEND;TZID=America/Toronto:20260606T120000
+RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=SA
+SUMMARY:Wallaceburg Farmers' Market
+LOCATION:Municipal Parking Lot D\, 708 James Street\, Wallaceburg\, Ontario\, N8A 2P5
+DESCRIPTION:Founded in 2017 by the Downtown Wallaceburg BIA\, the Wallaceburg Farmers' Market works to bring fresh harvest from the region's agricultural surroundings directly to your kitchen table. With the support of our community\, the Market has grown each year and draws thousands to the beautiful riverfront downtown of Wallaceburg.\n\nMore information: https://www.facebook.com/wallaceburgfarmersmarket/
+URL:https://www.facebook.com/wallaceburgfarmersmarket/
+ORGANIZER;CN=Downtown Wallaceburg BIA:mailto:info@wallaceburgbia.com
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
