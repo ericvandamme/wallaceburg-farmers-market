@@ -2,6 +2,8 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//wallaceburgbia.com//Wallaceburg Farmers Market//EN
 CALSCALE:GREGORIAN
+X-WR-CALNAME:Wallaceburg Farmers' Market
+X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
 UID:wallaceburg-farmers-market@wallaceburgbia.com
 DTSTAMP:20260310T120000Z
